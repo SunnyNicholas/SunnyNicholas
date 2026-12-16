@@ -37,7 +37,6 @@ At iSON I built KPI frameworks and Power BI dashboards for call-centre programme
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Datix Digital Invitation QR System** | Digital invitation cards for weddings, birthdays and graduations, delivered via WhatsApp | TypeScript |
 | **Supermarket System** | Supermarket management system | PHP |
 | **Kemil Healthcare Website** | Full healthcare website for Kemil Healthcare | JavaScript |
 | **Diamond Law Website** | Website for a law firm | Astro |
@@ -47,6 +46,7 @@ At iSON I built KPI frameworks and Power BI dashboards for call-centre programme
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Datix Invitation & QR Check-in System**](https://github.com/SunnyNicholas/Datix-Invitation-QR-System) | Digital invitation cards sent via WhatsApp, QR-code check-in at the door, guest management and an admin dashboard | Next.js · TypeScript · PHP · SQL |
 | [**Automatic Parking Payment System**](https://github.com/SunnyNicholas/APPS) | Bills drivers by length of stay, shows free slots, lets owners manage parking areas | Python · SQLite · HTML/CSS |
 | [**Price List Calculator**](https://github.com/SunnyNicholas/PRICING) | Quick browser-based price list calculator | HTML · JavaScript |
 | **FCR Automatic Report** | Automated first-call-resolution reporting | Power BI · Excel |
