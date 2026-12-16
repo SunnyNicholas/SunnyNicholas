@@ -1,11 +1,80 @@
-- 👋 Hi, I’m @SunnyNicholas
-- 👀 I’m interested in critical thinking and programming
-- 🌱 I’m currently learning barchelor of science with computer science
-- 💞️ I’m looking to collaborate on coding projects
-- 📫 How to reach me +255620731798 
- - On youtube www.youtube.com/channel/UCrHqc_gKLLgtw1gDckDf5Mg
- 
-<!---
-SunnyNicholas/SunnyNicholas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<h1 align="center">Hi, I'm Nicholaus Sanga (Sunny) 👋</h1>
+<h3 align="center">M&E Analyst · Data & MIS Specialist · Software Developer</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicholaus-sanga-283588204/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://sunnynicholas.github.io/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.youtube.com/channel/UCrHqc_gKLLgtw1gDckDf5Mg"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+</p>
+
+---
+
+### 🧑🏾‍💻 About me
+
+- 📍 Based in **Dar es Salaam, Tanzania**
+- 🎓 **BSc Computer Science**, University of Dar es Salaam (CoICT)
+- 📊 I turn raw data into decisions: **KPI frameworks, Power BI dashboards and automated reporting**
+- 🛠️ I also build web apps and systems with **Python, JavaScript, SQL and Laravel**
+- 🤝 Open to collaboration on **data, M&E and web projects**
+- 🗣️ English (fluent) · Swahili (native)
+
+### 💼 Experience highlights
+
+| Role | Organisation | Period |
+|---|---|---|
+| M&E Consultant | Prime Minister's Office | 2025 |
+| ICT Officer & Digital Marketing | Kemil Healthcare Ltd | 2025 |
+| Data Analyst & MIS | iSON Xperiences Tanzania | 2022 – 2023 |
+| Customer Care Executive | Vodacom Tanzania | 2021 – 2022 |
+| ICT Officer | University of Dar es Salaam | 2020 |
+| System Administrator (Intern) | Tanzania Revenue Authority | 2019 |
+
+At iSON I built KPI frameworks and Power BI dashboards for call-centre programmes serving Vodacom, Airtel, MTN, NCBA, Toyota and Sanlam.
+
+### 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Automatic Parking Payment System**](https://github.com/SunnyNicholas/APPS) | Bills drivers by length of stay, shows free slots, lets owners manage parking areas | Python · SQLite · HTML/CSS |
+| [**Price List Calculator**](https://github.com/SunnyNicholas/PRICING) | Quick browser-based price list calculator | HTML · JavaScript |
+| **FCR Automatic Report** | Automated first-call-resolution reporting | Power BI · Excel |
+| **NCBA Collection Dashboard** | Collections performance dashboard | Power BI |
+| [**TGAF Website**](https://tgaf.or.tz/) | Website for The Great African Foundation | WordPress |
+
+### 🧰 Tools & technologies
+
+**Data & M&E**<br>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Programming**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+**Web & mobile**<br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+
+### 🏅 Certifications & recognition
+
+- Cyber Security Detection & Prevention, IFM
+- Best Mathematics Teacher, Mapambanio Open School (2019 – 2021)
+- Honorable Member, The Great African Foundation (2024 – present)
+
+### 📈 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SunnyNicholas&show_icons=true&theme=transparent&hide_border=true" height="160" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SunnyNicholas&layout=compact&theme=transparent&hide_border=true" height="160" alt="Top languages">
+</p>
+
+---
+
+<p align="center"><i>Got a data, M&E or web project? Let's connect on <a href="https://www.linkedin.com/in/nicholaus-sanga-283588204/">LinkedIn</a>.</i></p>
