@@ -31,6 +31,18 @@
 
 At iSON I built KPI frameworks and Power BI dashboards for call-centre programmes serving Vodacom, Airtel, MTN, NCBA, Toyota and Sanlam.
 
+### 🏗️ Recent client work
+
+*Private repositories: code not public, details available on request.*
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Datix Digital Invitation QR System** | Digital invitation cards for weddings, birthdays and graduations, delivered via WhatsApp | TypeScript |
+| **Supermarket System** | Supermarket management system | PHP |
+| **Kemil Healthcare Website** | Full healthcare website for Kemil Healthcare | JavaScript |
+| **Diamond Law Website** | Website for a law firm | Astro |
+| **Plumbing Quality Fittings** | Business website for a plumbing fittings supplier | PHP |
+
 ### 🚀 Featured projects
 
 | Project | What it does | Stack |
@@ -51,6 +63,8 @@ At iSON I built KPI frameworks and Power BI dashboards for call-centre programme
 **Programming**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 **Web & mobile**<br>
@@ -59,6 +73,7 @@ At iSON I built KPI frameworks and Power BI dashboards for call-centre programme
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
