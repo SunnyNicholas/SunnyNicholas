@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Nicholaus Sanga (Sunny) 👋</h1>
-<h3 align="center">M&E Analyst · Data & MIS Specialist · Software Developer</h3>
+<h3 align="center">Full Stack Developer · M&E Analyst · Data & MIS Specialist</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nicholaus-sanga-283588204/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -13,8 +13,8 @@
 
 - 📍 Based in **Dar es Salaam, Tanzania**
 - 🎓 **BSc Computer Science**, University of Dar es Salaam (CoICT)
+- 💻 **Full stack developer**: I build web apps end to end, from **React and Bootstrap** front ends to **Laravel, Python and SQL** back ends
 - 📊 I turn raw data into decisions: **KPI frameworks, Power BI dashboards and automated reporting**
-- 🛠️ I also build web apps and systems with **Python, JavaScript, SQL and Laravel**
 - 🤝 Open to collaboration on **data, M&E and web projects**
 - 🗣️ English (fluent) · Swahili (native)
 
@@ -77,4 +77,4 @@ At iSON I built KPI frameworks and Power BI dashboards for call-centre programme
 
 ---
 
-<p align="center"><i>Got a data, M&E or web project? Let's connect on <a href="https://www.linkedin.com/in/nicholaus-sanga-283588204/">LinkedIn</a>.</i></p>
+<p align="center"><i>Got a web app, data or M&E project? Let's connect on <a href="https://www.linkedin.com/in/nicholaus-sanga-283588204/">LinkedIn</a>.</i></p>
